@@ -1,0 +1,12 @@
+streamlit
+openai
+pypdf
+python-docx
+google-genai
+huggingface_hub
+anthropic
+transformers
+sentence-transformers
+llama-cpp-python
+supabase
+python-dotenv
